@@ -1,0 +1,32 @@
+version: "1.0.0"
+organization: {name: null, department: null, structure: {}}
+terminology: {} # company definitions for CRD, CDD, RMA, AR etc.
+language: {default: auto, email: null, preserve_technical_terms: true}
+output:
+  depth: adaptive
+  formats: [markdown, docx, xlsx, email, json]
+  template: {word: null, excel: null, email: null}
+  visual: {logo: null, brand_color: "24445D", font: "Arial"}
+date: {format: "YYYY-MM-DD", timezone: null, day_count: calendar, holidays: []}
+currency: {default: null, precision: null, conversion_rules: {}}
+quantity: {default_unit: null, conversion_rules: {}}
+risk: {rating_mode: user_defined, ar_thresholds: {}, delivery_thresholds: {}, rma_thresholds: {}}
+sla: {}
+priority: {}
+closure_conditions: {ar: {}, delivery: {}, rma: {}}
+status_mapping: {}
+audience: {default: internal, disclosure_rules: {}}
+storage: {workspace: null, structured_data: json, tracker: xlsx, archive: markdown}
+file_naming: {pattern: null}
+custom_fields: {}
+tracking:
+  long_open_threshold_days: null
+  repeated_delay_threshold: null
+  preserve_history: true
+  auto_close_unmentioned_items: false
+training: {knowledge_base_depth: detailed}
+security:
+  anonymization: false
+  auto_send_email: false
+  auto_modify_business_system: false
+  overwrite_without_confirmation: false
